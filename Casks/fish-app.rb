@@ -1,6 +1,6 @@
 cask "fish-app" do
-  version "1.3.1"
-  sha256 "32962ce243b7740f6654b3d9c6168510e402676ba33ed98c96074f4487daf07f"
+  version "1.3.2"
+  sha256 "ebce43df35c01aeb2bd4d841d690ed809c39fdb3bb45a4616a883578140d2979"
 
   url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v#{version}/Fish-#{version}.dmg"
   name "Fish"
