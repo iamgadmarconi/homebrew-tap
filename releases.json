@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "tag": "fish-v2.3.1",
+      "prerelease": false,
+      "assets": {
+        "Fish-2.3.1.dmg": "2baf5ceb7ddf68bd95bdb31e765d0178b1c5426269f7508d8a4dae5c3cdf5715"
+      }
+    },
+    {
       "tag": "tuna-v2.3.0",
       "prerelease": false,
       "assets": {
