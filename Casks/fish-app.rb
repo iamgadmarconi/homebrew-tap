@@ -1,8 +1,8 @@
 cask "fish-app" do
-  version "2.1.2"
-  sha256 "a0e1d843ff8529d25ceb8f5513a79666b067ffee27e20f482486cc854e6bf3d3"
+  version "2.3.0"
+  sha256 "8b14ba563492982ab371e63601034eef6e2db753d7ff196b36d36ba87767bffb"
 
-  url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/fish-v#{version}/Fish-#{version}.dmg"
+  url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v#{version}/Fish-#{version}.dmg"
   name "Fish"
   desc "Native macOS client for tuna coding agents"
   homepage "https://github.com/iamgadmarconi/homebrew-tap"
