@@ -1,6 +1,13 @@
 {
   "releases": [
     {
+      "tag": "fish-v2.3.2",
+      "prerelease": false,
+      "assets": {
+        "Fish-2.3.2.dmg": "998896dfc65fa2ac1b2137858d1abab9e328bf8c6ca4de46bc1b3ded14eb0383"
+      }
+    },
+    {
       "tag": "fish-v2.3.1",
       "prerelease": false,
       "assets": {
