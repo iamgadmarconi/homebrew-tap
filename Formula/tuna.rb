@@ -1,28 +1,28 @@
 class Tuna < Formula
   desc "Multi-agent coding harness for the terminal"
   homepage "https://github.com/iamgadmarconi/homebrew-tap"
-  version "3.0.5"
+  version "3.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.0.5/tuna-3.0.5-darwin-arm64.tar.gz"
-      sha256 "258a68280e588b98852c57ccd0256f18a7e7bcf9f4150c266153a05408a752ca"
+      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.1.0/tuna-3.1.0-darwin-arm64.tar.gz"
+      sha256 "52affa7bc630a927a39486efb3be08b1dd1fd776d4de31b19f369433954ad489"
     end
     on_intel do
-      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.0.5/tuna-3.0.5-darwin-x86_64.tar.gz"
-      sha256 "0afca1cf6e3c2e0f625512f4b3614cdf0291a47db00cee51e6bc8975a8dbf512"
+      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.1.0/tuna-3.1.0-darwin-x86_64.tar.gz"
+      sha256 "563f4faf559fe907e1133929ba6d364b13aa3eb836125641a311bf593451a810"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.0.5/tuna-3.0.5-linux-arm64.tar.gz"
-      sha256 "b90cf8730a169499ca95f64462626d7f49355dc97609dea3bcbbec43edf525a2"
+      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.1.0/tuna-3.1.0-linux-arm64.tar.gz"
+      sha256 "1bb92c2812730a6ac063ab5b8c0592b84ff49dde80c8fc11ce7e672579d305f7"
     end
     on_intel do
-      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.0.5/tuna-3.0.5-linux-x86_64.tar.gz"
-      sha256 "0b8c5b27d35078f25a9e94c9e38fad602da89b02554a421ab9c2019fb3c64537"
+      url "https://github.com/iamgadmarconi/homebrew-tap/releases/download/tuna-v3.1.0/tuna-3.1.0-linux-x86_64.tar.gz"
+      sha256 "90108e59bfb4055b877d356d771af0be337bc7c34ee4dbfe51e14ccfafdee0bf"
     end
   end
 
