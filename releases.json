@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag": "tuna-v3.3.7",
+      "prerelease": false,
+      "assets": {
+        "tuna-3.3.7-darwin-arm64.tar.gz": "2946910386329836b758abf0399187675a251573504daf463820707b51b6f83e",
+        "tuna-3.3.7-darwin-x86_64.tar.gz": "85a8fc9cf71213e45cf7342d319a7081f95bf974b278b177bdc767392761c884",
+        "tuna-3.3.7-linux-arm64.tar.gz": "a469b49f0ef9184c0b8a04eb6a8e1d3ecc8a4fa6cc4ad18110dfa74128e26bf6",
+        "tuna-3.3.7-linux-x86_64.tar.gz": "581891669dadf399227934cf20f6ef9fb0acbb42933042ea707c0dbfb10f64e7",
+        "Fish-3.3.7.dmg": "fd9bf90364a7ca3b3ce4e069cd84ee8d9eb90481188c892543402c6176dba49e"
+      }
+    },
+    {
       "tag": "tuna-v3.3.6",
       "prerelease": false,
       "assets": {
